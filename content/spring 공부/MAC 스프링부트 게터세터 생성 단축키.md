@@ -1,0 +1,1 @@
+CTRL + ENTER (원래 command + n 인데 내 맥은 안됨. 윈도우는 alt + insert)
